@@ -1,0 +1,2 @@
+C:\Users\mirta\source\repos\NextWareHouse\NextWareHouse.Api\wwwroot\index.html
+wwwroot\index.html

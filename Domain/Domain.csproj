@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Domain</RootNamespace>
+  </PropertyGroup>
+
+  <!--
+    Domain is intentionally pure: NO project references and NO external NuGet packages.
+    DomainError carries plain int HTTP status codes (see Common/Entities/DomainError.cs)
+    so the domain never depends on EF Core, MediatR, ASP.NET, or any DbContext.
+  -->
+
+</Project>
